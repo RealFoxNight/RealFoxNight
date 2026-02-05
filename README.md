@@ -20,7 +20,7 @@
 ---
 
 ### 🖤 stats
-<img src="https://github-readme-stats.vercel.app/api?username=RealFoxNight&show_icons=true&theme=midnight-purple" />
+<img src="https://github.com/RealFoxNight/RealFoxNight/blob/main/github-contribution-grid-snake-dark.svg" />
 
 ---
 
