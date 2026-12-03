@@ -9,15 +9,6 @@
 🎨 aesthetic-focused  
 🌙 building under **uncoverit**
 
----
-
-### 🌸 connect with me
-<p align="center">·
-  <a href="https://github.com/RealFoxNight">GitHub</a>
-</p>
-
----
-
 ### 🖤 stats
 <img src="https://github.com/RealFoxNight/RealFoxNight/blob/main/github-contribution-grid-snake-dark.svg" />
 
