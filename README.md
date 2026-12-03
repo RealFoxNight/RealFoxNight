@@ -12,8 +12,7 @@
 ---
 
 ### 🌸 connect with me
-<p align="center">
-  <a href="https://t.me/lightexeyt">Telegram</a> ·
+<p align="center">·
   <a href="https://github.com/RealFoxNight">GitHub</a>
 </p>
 
